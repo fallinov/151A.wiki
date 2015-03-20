@@ -68,7 +68,7 @@ Autre solutions, commencer sur la première igne et indenter les lignes suivante
 );
 </pre>
 
-Lorsque qu'on utilise cette déclaration, nous encourageons l'utilisation d'une &quot;virgule de fuite&quot; pour le dernier élément du tableau. Cela facillite l'ajout de nouvelles valeurs et évites les erreurs d'oubli de virgule.
+Lorsque qu'on utilise cette déclaration, nous encourageons l'utilisation d'une &quot;virgule de fuite&quot; pour le dernier élément du tableau. Cela facilite l'ajout de nouvelles valeurs et évites les erreurs d'oubli de virgule.
 
 #### Tableaux associatifs
 
@@ -102,9 +102,7 @@ public function bar()
 }
 </pre>
 
-In cases where the argument list exceeds the maximum line length, you may introduce line breaks. Additional arguments to the function or method must be indented one additional level beyond the function or method declaration. A line break should then occur before the closing argument paren, which should then be placed on the same line as the opening brace of the function or method with one space separating the two, and at the same indentation level as the function or method declaration. The following is an example of one such situation:
-
-Au cas ou la liste des arguments dépasse le maximum de caractères authorisés par ligne, vous devez ajouter un saut de ligne. Les arguments additionnel seront simplement indentés d'une unité pour chaque ligne suivante.
+Au cas ou la liste des arguments dépasse le maximum de caractères autorisés par ligne, vous devez ajouter un saut de ligne. Les arguments additionnels seront simplement endenté d'une unité pour chaque ligne suivante.
 
 Il faudra  ajouté un retour après le dernier argument, fermer la parenthèse, ajouter un espace et ouvrir une accolade sur la même ligne.
 <pre>
@@ -178,7 +176,7 @@ threeArguments(array(
 
 ####  If / Else / Elseif 
 
-Les structure de contrôles basées sur les constructions if et elseif doivent avoir un seul espace avant la parenthèse ouvrante de la condition, et un seul espace après la parenthèse fermante.
+Les structures de contrôles basées sur les constructions if et elseif doivent avoir un seul espace avant la parenthèse ouvrante de la condition, et un seul espace après la parenthèse fermante.
 
 Pour la condition entre les parenthèses, les opérateurs doivent être séparés par des espaces pour une meilleure lisibilité. Les parenthèses internes sont conseillées pour améliorer le regroupement logique de longues conditions.
 
@@ -188,9 +186,7 @@ L'accolade ouvrante est écrite sur la même ligne que la condition. L'accolade 
 }
 </pre>
 
-If the conditional statement causes the line length to exceed the maximum line length and has several clauses, you may break the conditional into multiple lines. In such a case, break the line prior to a logic operator, and pad the line such that it aligns under the first character of the conditional clause. The closing paren in the conditional will then be placed on a line with the opening brace, with one space separating the two, at an indentation level equivalent to the opening control statement.
-
-Si la condition dépasse le nombre maximum de caractères authorisés, on aoutera un retour avant chaque opérateur logique.
+Si la condition dépasse le nombre maximum de caractères autorisés, on aoutera un retour avant chaque opérateur logique.
 
 Dans ce cas, chaque ligne successive doit être remplie par des espaces pour que opérateurs logiques soient alignés. On fermera la condition sur une nouvelle ligne au même niveau que le début de la condition, suivi d'un espace et de l'accolade d'ouverture.
 <pre>if (($a == $b)
@@ -201,7 +197,7 @@ Dans ce cas, chaque ligne successive doit être remplie par des espaces pour que
 }
 </pre>
 
-Pour les instruction &quot;if&quot; qui incluent &quot;elseif&quot; ou &quot;else&quot;, les conventions de formatage sont similaires à celles de la construction &quot;if&quot;. Les exemples suivants montrent le formatage approprié pour les structures &quot;if&quot; avec &quot;else&quot; et/ou les constructions &quot;elseif&quot; :
+Pour les instructions &quot;if&quot; qui incluent &quot;elseif&quot; ou &quot;else&quot;, les conventions de formatage sont similaires à celles de la construction &quot;if&quot;. Les exemples suivants montrent le formatage approprié pour les structures &quot;if&quot; avec &quot;else&quot; et/ou les constructions &quot;elseif&quot; :
 <pre>if ($a != 2) {
     $a = 2;
 } else {
