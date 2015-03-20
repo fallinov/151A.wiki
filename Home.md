@@ -69,12 +69,10 @@ Tout fichier contenant du code PHP doit se terminer par l'extension
     &quot;.php&quot;. Ces exemples montrent des noms de fichiers acceptables
     :
 
-    <pre>
-personnes.php
+<pre>personnes.php
 personnes_ajout.php
 personnes-ajout.php 
-personnesAjout.php
-</pre>
+personnesAjout.php</pre>
 
 ### Fonctions et méthodes
 
@@ -92,11 +90,9 @@ La clarté est conseillée. Le nom des fonctions devrait être aussi
 
 Voici des exemples de noms acceptables pour des fonctions :
 
-    <pre>
-validerFormulaire()
+<pre>validerFormulaire()
 afficherProduit()
-supprimerPersonne()        
-</pre>
+supprimerPersonne()</pre>
 
 ### Variables
 
@@ -133,9 +129,7 @@ Par exemple, UTILISATEUR_NOM est permis mais UTILISATEURNOM ne l'est
 Les codes PHP doivent toujours être délimités dans la forme complète,
     par les balises PHP standards :
 
-    <pre>
-&lt;?php    ?&gt;
-</pre>
+<pre>&lt;?php    ?&gt;</pre>
 
 Les balises courtes d'ouvertures (&quot;&lt;?&quot;) ne sont pas
     autorisées. Pour les fichiers ne contenant que du code PHP, la balise de
@@ -149,9 +143,7 @@ Lorsqu'une chaîne est littérale (c'est-à-dire qu'elle ne contient pas de
     substitution de variables), l'apostrophe ou guillemet simple doit être
     utilisé pour démarquer la chaîne :
 
-    <pre>
-$a = 'Exemple de chaîne de caractères';
-</pre>
+<pre>$a = 'Exemple de chaîne de caractères';</pre>
 
 #### Chaînes de caractères littérales avec apostrophes
 
@@ -159,10 +151,8 @@ Lorsque qu'une chaîne littérale contient des apostrophes, il est permis
     de les démarquer en utilisant les guillemets doubles. Ceci est
     particulièrement conseillé pour les requêtes SQL :
 
-    <pre>
-$sql = &quot;SELECT `id`, `name` from `people` &quot;
-     . &quot;WHERE `name`='Eric' OR `name`='Caroline'&quot;;
-</pre>
+<pre>$sql = &quot;SELECT `id`, `name` from `people` &quot;
+    . &quot;WHERE `name`='Eric' OR `name`='Caroline'&quot;;</pre>
 
 La syntaxe ci-dessus est préférée à l'échappement des apostrophes car
     elle est plus facile à lire.
@@ -172,11 +162,9 @@ La syntaxe ci-dessus est préférée à l'échappement des apostrophes car
 La substitution des variables est permise en utilisant une de ces deux
     formes :
 
-    <pre>
-$greeting = &quot;Bonjour $name, bienvenue !&quot;;
+    <pre>$greeting = &quot;Bonjour $name, bienvenue !&quot;;
 
-$greeting = &quot;Bonjour {$name}, bienvenue !&quot;;
-</pre>
+$greeting = &quot;Bonjour {$name}, bienvenue !&quot;;</pre>
 
 Pour des raisons d'uniformité, cette forme n'est pas permise :
 
