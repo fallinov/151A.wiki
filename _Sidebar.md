@@ -1,1 +1,1 @@
-[[Formatage-des-fichiers-PHP#longueur-maximum-dune-ligne]]
+[[Longueur maximum d'une ligne | Formatage-des-fichiers-PHP#longueur-maximum-dune-ligne]]
