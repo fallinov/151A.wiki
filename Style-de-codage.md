@@ -17,8 +17,8 @@ Lorsqu'une chaîne est littérale (c'est-à-dire qu'elle ne contient pas de subs
 
 Lorsque qu'une chaîne littérale contient des apostrophes, il est permis de les démarquer en utilisant les guillemets doubles. Ceci est particulièrement conseillé pour les requêtes SQL
 
-<pre>$sql = "SELECT id, name from people "
-     . "WHERE name=";</pre>
+<pre>$sql = SELECT id, name from people 
+     . WHERE name=</pre>
 
 La syntaxe ci-dessus est préférée à l'échappement des apostrophes car elle est plus facile à lire.
 
