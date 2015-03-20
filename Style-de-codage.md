@@ -17,8 +17,9 @@ Lorsqu'une chaîne est littérale (c'est-à-dire qu'elle ne contient pas de subs
 
 Lorsque qu'une chaîne littérale contient des apostrophes, il est permis de les démarquer en utilisant les guillemets doubles. Ceci est particulièrement conseillé pour les requêtes SQL
 
-<pre>$sql = SELECT id, name from people 
-     . WHERE name=</pre>
+<pre>$sql = &quot;SELECT `id`, `name` from `people` &quot;
+     . &quot;WHERE `name`='Eric' OR `name`='Caroline'&quot;;
+</pre>
 
 La syntaxe ci-dessus est préférée à l'échappement des apostrophes car elle est plus facile à lire.
 
@@ -40,7 +41,8 @@ Les chaînes peuvent êtres concaténées en utilisant l'opérateur &quot;.&quot
 Lors de la concaténation de chaînes avec l'opérateur &quot;.&quot;, il est permis de couper le segment en plusieurs lignes pour améliorer la lisibilité. Dans ces cas, chaque nouvelle ligne doit être remplie avec des espaces, de façon à aligner le &quot;.&quot; sous l'opérateur &quot;=&quot; :
 <pre>$sql = &quot;SELECT `id`, `name` FROM `people` &quot;
      . &quot;WHERE `name` = 'Caroline' &quot;
-     . &quot;ORDER BY `name` ASC &quot;;        </pre>
+     . &quot;ORDER BY `name` ASC &quot;;
+</pre>
 
 ### Tableaux
 
@@ -56,13 +58,15 @@ Lors de la déclaration de tableaux indexés avec la construction array, un espa
 Il est aussi permis de déclarer des tableaux indexés sur plusieurs lignes en utilisant la construction array. Dans ce cas, chaque nouvelle ligne doit être remplie par des espaces jusqu'à ce que cette ligne s'aligne, comme il est montré dans l'exemple suivant :
 <pre>$sampleArray = array(1, 2, 3, 'Jean', 'Némarre',
                      $a, $b, $c,
-                     56.44, $d, 500);</pre>
+                     56.44, $d, 500);
+</pre>
 
 Autre solutions, commencer sur la première igne et indenter les lignes suivantes d'un niveau puis terminer la déclarariont au même niveau avec &quot;);&quot;.
 <pre>$sampleArray = array(1, 2, 3, 'Jean', 'Némarre',
     $a, $b, $c,
     56.44, $d, 500,
-);</pre>
+);
+</pre>
 
 Lorsque qu'on utilise cette déclaration, nous encourageons l'utilisation d'une &quot;virgule de fuite&quot; pour le dernier élément du tableau. Cela facillite l'ajout de nouvelles valeurs et évites les erreurs d'oubli de virgule.
 
@@ -70,14 +74,16 @@ Lorsque qu'on utilise cette déclaration, nous encourageons l'utilisation d'une 
 
 Lorsque de la déclaration de tableaux associatifs avec la construction array, il est conseillé de séparer la définition sur plusieurs lignes. Dans ce cas, chaque ligne successive doit être remplie par des espaces pour que les clés et les valeurs soient alignées :
 <pre>$sampleArray = array('firstKey'  =&gt; 'firstValue',
-                     'secondKey' =&gt; 'secondValue');</pre>
+                     'secondKey' =&gt; 'secondValue');
+</pre>
 
 Alternative avec &quot;virgule de fuite&quot; :
 
 <pre>$sampleArray = array(
     'firstKey'  =&gt; 'firstValue',
     'secondKey' =&gt; 'secondValue',
-);</pre>
+);
+</pre>
 
 ### Fonctions et méthodes
 
@@ -110,7 +116,8 @@ public function bar($arg1, $arg2, $arg3,
 ) {
     // all contents of function
     // must be indented four spaces
-}</pre>
+}
+</pre>
 
  Le passage par référence est permis uniquement dans la déclaration de la fonction :
 <pre>
@@ -141,7 +148,8 @@ public function bar()
 public function bar()
 {
     return $this-&gt;bar;
-}    </pre>
+}
+</pre>
 
 ####  Usage de fonctions et méthodes
 
@@ -163,7 +171,8 @@ threeArguments(array(
     1, 2, 3, 'Zend', 'Studio',
     $a, $b, $c,
     56.44, $d, 500
-), 2, 3);</pre>
+), 2, 3);
+</pre>
 
 ###         Structure de contrôle
 
@@ -176,7 +185,8 @@ Pour la condition entre les parenthèses, les opérateurs doivent être séparé
 L'accolade ouvrante est écrite sur la même ligne que la condition. L'accolade fermante est toujours écrite sur sa propre ligne. Tout contenu présent à l'intérieur des accolades doit être indenté par 4 espaces.
 <pre>if ($a != 2) {
     $a = 2;
-}       </pre>
+}
+</pre>
 
 If the conditional statement causes the line length to exceed the maximum line length and has several clauses, you may break the conditional into multiple lines. In such a case, break the line prior to a logic operator, and pad the line such that it aligns under the first character of the conditional clause. The closing paren in the conditional will then be placed on a line with the opening brace, with one space separating the two, at an indentation level equivalent to the opening control statement.
 
@@ -188,7 +198,8 @@ Dans ce cas, chaque ligne successive doit être remplie par des espaces pour que
     || (Foo::CONST == $d)
 ) {
     $a = $d;
-}</pre>
+}
+</pre>
 
 Pour les instruction &quot;if&quot; qui incluent &quot;elseif&quot; ou &quot;else&quot;, les conventions de formatage sont similaires à celles de la construction &quot;if&quot;. Les exemples suivants montrent le formatage approprié pour les structures &quot;if&quot; avec &quot;else&quot; et/ou les constructions &quot;elseif&quot; :
 <pre>if ($a != 2) {
@@ -216,7 +227,8 @@ if (($a == $b)
     $a = $c;
 } else {
     $a = $b;
-}</pre>
+}
+</pre>
 
 PHP permet que ces instructions soient écrites sans accolades dans certaines circonstances.
 
@@ -236,7 +248,8 @@ Tout le contenu à l'intérieur de l'instruction &quot;switch&quot; doit être i
 
     default:
         break;
-}</pre>
+}
+</pre>
 
 *La construction default ne doit jamais être oubliée dans une instruction switch.*
 
@@ -264,7 +277,8 @@ Chaque fichier qui contient du code PHP doit avoir un bloc d'entête en haut du 
 * @author Jean Némarre &lt;j.nemarre@divtec.ch&gt;
 * @copyright  Copyright (c) 2015 DIVTEC, Porrentruy, CH (http://www.divtec.ch)
 * @version    1.0.1
-*/</pre>
+*/
+</pre>
 
 Version automatique :
 <pre>* @version    $Id:$</pre>
@@ -290,4 +304,5 @@ function PersonneNomAge($nom, $age)
         return $nom . " " . $age . " ans";
     }
     return null;
-}</pre>
+}
+</pre>
