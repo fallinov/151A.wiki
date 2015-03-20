@@ -12,5 +12,4 @@ Les sujets traités dans les conventions de codage sont :
 
 ## Buts
 
-De bonnes conventions de codage sont importantes dans tout projet de développement, et plus particulièrement lorsque plusieurs développeurs travaillent en même temps sur le projet. Avoir ces conventions permet de s'assurer que le code est de haute qualité, peu buggé et facilement maintenu.
-
+De bonnes conventions de codage sont importantes dans tout projet de développement, et plus particulièrement lorsque plusieurs développeurs travaillent en même temps sur le projet. Avoir ces conventions permet de s'assurer que le code est de haute qualité, peu bogué et facilement maintenu.
