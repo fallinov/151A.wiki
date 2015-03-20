@@ -1,14 +1,11 @@
-      
-
 # Convention de codage PHP
-
 Extrait des convention de codage PHP de Zend Framework
 
 ## Vue d'ensemble
 
 ###  Portée
 
- Ce document fournit les lignes directrices pour le formatage de code et la documentation pour les contributeurs individuels et les équipes contributrices aux projets PHP de la DIVTEC. 
+Ce document fournit les lignes directrices pour le formatage de code et la documentation pour les contributeurs individuels et les équipes contributrices aux projets PHP de la DIVTEC. 
 
 Les sujets traités dans les conventions de codage sont :
 
@@ -18,7 +15,7 @@ Les sujets traités dans les conventions de codage sont :
 
 ### Buts
 
- De bonnes conventions de codage sont importantes dans tout projet de développement, et plus particulièrement lorsque plusieurs développeurs travaillent en même temps sur le projet. Avoir ces conventions permet de s'assurer que le code est de haute qualité, peu buggé et facilement maintenu.
+De bonnes conventions de codage sont importantes dans tout projet de développement, et plus particulièrement lorsque plusieurs développeurs travaillent en même temps sur le projet. Avoir ces conventions permet de s'assurer que le code est de haute qualité, peu buggé et facilement maintenu.
 
 ## Formatage des fichiers PHP
 
@@ -44,7 +41,7 @@ Note : N'utilisez pas de retour chariots (CR) comme le font les Macintosh (0x0D)
 
 ### Noms de fichiers
 
- Pour tous les  fichiers, seuls des caractères alphanumériques, tirets bas et tirets demi-cadratin (&quot;-&quot;) sont autorisés. Les espaces et les caractères spéciaux sont interdits.      
+Pour tous les  fichiers, seuls des caractères alphanumériques, tirets bas et tirets demi-cadratin (&quot;-&quot;) sont autorisés. Les espaces et les caractères spéciaux sont interdits.      
 
 Note : L'utilisation de la &quot;notationCamel&quot; est réservée aux fichier décrivant des Class, objets.
 
@@ -56,7 +53,7 @@ personnesAjout.php</pre>
 
 ### Fonctions et méthodes
 
- Les noms de fonctions ne peuvent contenir que des caractères alphanumériques. Les tirets bas (&quot;_&quot;) ne sont pas permis. Les nombres sont autorisés mais déconseillés.
+Les noms de fonctions ne peuvent contenir que des caractères alphanumériques. Les tirets bas (&quot;_&quot;) ne sont pas permis. Les nombres sont autorisés mais déconseillés.
 
 Les noms de fonctions doivent toujours commencer avec une lettre en minuscule. Quand un nom de fonction est composé de plus d'un seul mot, la première lettre de chaque mot doit être mise en majuscule. C'est ce que l'on appelle communément la &quot;notationCamel&quot;.
 
@@ -69,7 +66,7 @@ supprimerPersonne()        </pre>
 
 ### Variables
 
- Les noms de variables ne peuvent contenir que des caractères alphanumériques. Les tirets bas ne sont pas permis. Les nombres sont autorisés mais déconseillés.
+Les noms de variables ne peuvent contenir que des caractères alphanumériques. Les tirets bas ne sont pas permis. Les nombres sont autorisés mais déconseillés.
 
 Tout comme les noms de fonction (cf la section ci-dessus), les noms de variables doivent toujours commencer par un caractère en minuscule et suivre la convention de capitalisation de la &quot;notationCamel&quot;.
 
@@ -77,7 +74,7 @@ La clarté est conseillée. Les variables devraient toujours être aussi claires
 
 ### Constantes
 
- Les constantes peuvent contenir des caractères alphanumériques et des tirets bas. Les nombres sont autorisés.
+Les constantes peuvent contenir des caractères alphanumériques et des tirets bas. Les nombres sont autorisés.
 
 Les constantes doivent toujours être en majuscule, cependant les mots pouvant les composer doivent être séparés par des tiret-bats (&quot;_&quot;).
 
@@ -87,10 +84,10 @@ Par exemple, UTILISATEUR_NOM est permis mais UTILISATEURNOM ne l'est pas.
 
 ### Démarcation du code PHP
 
- Les codes PHP doivent toujours être délimités dans la forme complète, par les balises PHP standards :
+Les codes PHP doivent toujours être délimités dans la forme complète, par les balises PHP standards :
 <pre>&lt;?php    ?&gt;</pre>
 
- Les balises courtes d'ouvertures (&quot;&lt;?&quot;) ne sont pas autorisées. Pour les fichiers ne contenant que du code PHP, la balise de fermeture doit toujours être omise (Voir Général).
+Les balises courtes d'ouvertures (&quot;&lt;?&quot;) ne sont pas autorisées. Pour les fichiers ne contenant que du code PHP, la balise de fermeture doit toujours être omise (Voir Général).
 
 ### Chaînes de caractères
 
@@ -105,7 +102,7 @@ Lorsque qu'une chaîne littérale contient des apostrophes, il est permis de les
 <pre>$sql = &quot;SELECT `id`, `name` from `people` &quot;
      . &quot;WHERE `name`='Eric' OR `name`='Caroline'&quot;;</pre>
 
- La syntaxe ci-dessus est préférée à l'échappement des apostrophes car elle est plus facile à lire.
+La syntaxe ci-dessus est préférée à l'échappement des apostrophes car elle est plus facile à lire.
 
 #### Substitution de variables
 
@@ -138,7 +135,7 @@ Un tableau indexé peut commencer avec n'importe quel nombre positif, cependant 
 Lors de la déclaration de tableaux indexés avec la construction array, un espace doit être ajouté après chaque virgule délimitante, pour améliorer la lisibilité :
 <pre>$sampleArray = array(1, 2, 3, 'Jean', 'Némarre');</pre>
 
- Il est aussi permis de déclarer des tableaux indexés sur plusieurs lignes en utilisant la construction array. Dans ce cas, chaque nouvelle ligne doit être remplie par des espaces jusqu'à ce que cette ligne s'aligne, comme il est montré dans l'exemple suivant :
+Il est aussi permis de déclarer des tableaux indexés sur plusieurs lignes en utilisant la construction array. Dans ce cas, chaque nouvelle ligne doit être remplie par des espaces jusqu'à ce que cette ligne s'aligne, comme il est montré dans l'exemple suivant :
 <pre>$sampleArray = array(1, 2, 3, 'Jean', 'Némarre',
                      $a, $b, $c,
                      56.44, $d, 500);</pre>
@@ -231,11 +228,13 @@ public function bar()
 ####  Usage de fonctions et méthodes
 
 Les arguments d'une fonction sont séparés par un espace après la virgule de délimitation. Voici un exemple d'un appel de fonction qui prend trois arguments :
+
 <pre>threeArguments(1, 2, 3);</pre>
 
- L'appel par référence est interdit. Référez vous à la section sur la déclaration de fonctions pour la méthode correcte de passage des argument par référence.
+L'appel par référence est interdit. Référez vous à la section sur la déclaration de fonctions pour la méthode correcte de passage des argument par référence.
 
 Pour les fonctions dont les arguments peuvent être des tableaux, l'appel à la fonction doit inclure la construction &quot;array&quot; et peut être divisé en plusieurs ligne pour améliorer la lecture. Dans ces cas, les standards d'écriture de tableaux s'appliquent aussi :
+
 <pre>threeArguments(array(1, 2, 3), 2, 3);
 
 threeArguments(array(1, 2, 3, 'Zend', 'Studio',
@@ -261,7 +260,7 @@ L'accolade ouvrante est écrite sur la même ligne que la condition. L'accolade 
     $a = 2;
 }       </pre>
 
- If the conditional statement causes the line length to exceed the maximum line length and has several clauses, you may break the conditional into multiple lines. In such a case, break the line prior to a logic operator, and pad the line such that it aligns under the first character of the conditional clause. The closing paren in the conditional will then be placed on a line with the opening brace, with one space separating the two, at an indentation level equivalent to the opening control statement.
+If the conditional statement causes the line length to exceed the maximum line length and has several clauses, you may break the conditional into multiple lines. In such a case, break the line prior to a logic operator, and pad the line such that it aligns under the first character of the conditional clause. The closing paren in the conditional will then be placed on a line with the opening brace, with one space separating the two, at an indentation level equivalent to the opening control statement.
 
 Si la condition dépasse le nombre maximum de caractères authorisés, on aoutera un retour avant chaque opérateur logique.
 
@@ -299,13 +298,13 @@ if (($a == $b)
     $a = $c;
 } else {
     $a = $b;
-} </pre>
+}</pre>
 
-          PHP permet que ces instructions soient écrites sans accolades dans certaines circonstances.
+PHP permet que ces instructions soient écrites sans accolades dans certaines circonstances.
 
 La convention de codage ne fait pas de différentiation et **toutes les instructions &quot;if&quot;, &quot;elseif&quot; et &quot;else&quot; doivent utiliser des accolades**.
 
-####          Switch
+#### Switch
 
 Les instructions de contrôle avec &quot;switch&quot; ne doivent avoir qu'un seul espace avant la parenthèse ouvrante de l'instruction conditionnelle, et aussi un seul espace après la parenthèse fermante.
 
@@ -321,7 +320,7 @@ Tout le contenu à l'intérieur de l'instruction &quot;switch&quot; doit être i
         break;
 }</pre>
 
- **La construction default ne doit jamais être oubliée dans une instruction switch.**
+*La construction default ne doit jamais être oubliée dans une instruction switch.*
 
 NOTE : Il est parfois pratique d'écrire une clause case qui passe à travers le case suivant en omettant l'inclusion de break ou return. Pour distinguer ce cas d'un bug, toute clause case ne contenant pas break ou return doit contenir le commentaire &quot;// break intentionally omitted&quot;.
 
@@ -338,6 +337,7 @@ Ci-dessous vous trouverez des exemples de tels docblocs.
 #### Fichiers
 
 Chaque fichier qui contient du code PHP doit avoir un bloc d'entête en haut du fichier qui contient au minimum ces balises phpDocumentor :
+
 <pre>/**
 * Description courte du fichier
 *
@@ -356,9 +356,9 @@ Version automatique :
 Chaque fonction, méthode, doit avoir un docblock contenant au minimum :
 
 *   Une description de la fonction
-*   Tous les arguments*   Toutes les valeurs de retour possibles
+*   Tous les arguments
+*   Toutes les valeurs de retour possibles
 
-&nbsp;
 <pre>/**
 * Retourne le nom et l'âge passés en paramètres 
 *
