@@ -9,6 +9,7 @@ Les sujets traités dans les conventions de codage sont :
 1. [[Formatage des fichiers PHP | 1.1-Formatage-des-fichiers-PHP]]
 2. [[Conventions de nommage | 1.2-Conventions-de-nommage]]
 3. [[Style de codage | 1.3-Style-de-codage]]
+4. [[Documentation | 1.4-Documentation]]
 
 ## Buts
 
