@@ -14,7 +14,7 @@ La longueur maximum de toute ligne de code PHP est de 120 caractères.
 
 ### Terminaison de lignes
 
-La terminaison de ligne est la terminaison standard pour les fichier textes UNIX. Les lignes doit finir seulement avec un &quot;linefeed&quot; (LF). Les linefeeds sont représentés comme 10 en ordinal, ou 0x0A en hexadécimal.
+La terminaison de ligne est la terminaison standard pour les fichiers textes UNIX. Les lignes doivent finir seulement avec un &quot;linefeed&quot; (LF). Les linefeeds sont représentés comme 10 en ordinal, ou 0x0A en hexadécimal.
 
 Note : N'utilisez pas de retour chariots (CR) comme le font les Macintosh (0x0D) ou de combinaison retour chariot/linefeed (CRLF) comme le font les ordinateurs sous Windows (0x0D, 0x0A).
 
@@ -48,7 +48,7 @@ supprimerPersonne()        </pre>
 
 Les noms de variables ne peuvent contenir que des caractères alphanumériques. Les tirets bas ne sont pas permis. Les nombres sont autorisés mais déconseillés.
 
-Tout comme les noms de fonction (cf la section ci-dessus), les noms de variables doivent toujours commencer par un caractère en minuscule et suivre la convention de capitalisation de la &quot;notationCamel&quot;.
+Tout comme les noms de fonction (cf. la section ci-dessus), les noms de variables doivent toujours commencer par un caractère en minuscule et suivre la convention de capitalisation de la &quot;notationCamel&quot;.
 
 La clarté est conseillée. Les variables devraient toujours être aussi claires que pratiques. Des noms de variables comme &quot;$i&quot; et &quot;$n&quot; sont déconseillé pour tout autre usage que les petites boucles. Si une boucle contient plus de 20 lignes de code, les variables pour les indices doivent avoir des noms descriptifs.
 
