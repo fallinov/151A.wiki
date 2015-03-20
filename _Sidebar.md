@@ -1,1 +1,1 @@
-[[my internal link|Formatage-des-fichiers-PHP#longueur-maximum-dune-ligne]]
+[[Formatage-des-fichiers-PHP#longueur-maximum-dune-ligne]]
