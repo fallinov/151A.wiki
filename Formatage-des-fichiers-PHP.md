@@ -1,5 +1,3 @@
-# Formatage des fichiers PHP
-
 ##  Général
 
 Pour les fichiers contenant uniquement du code PHP, la balise de fermeture (&quot;?&gt;&quot;) n'est jamais permise. Elle n'est pas requise par PHP. Ne pas l'inclure permet de se prémunir des problèmes liés à l'injection accidentelle d'espaces blancs dans la sortie.
