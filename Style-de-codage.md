@@ -1,4 +1,4 @@
-# Démarcation du code PHP
+## Démarcation du code PHP
 
 Les codes PHP doivent toujours être délimités dans la forme complète, par les balises PHP standards :
 <pre>&lt;?php    ?&gt;</pre>
@@ -14,8 +14,10 @@ Lorsqu'une chaîne est littérale (c'est-à-dire qu'elle ne contient pas de subs
 
 ####  Chaînes de caractères littérales avec apostrophes
 
-Lorsque qu'une chaîne littérale contient des apostrophes, il est permis de les démarquer en utilisant les guillemets doubles. Ceci est particulièrement conseillé pour les requêtes SQL :
+Lorsque qu'une chaîne littérale contient des apostrophes, il est permis de les démarquer en utilisant les guillemets doubles. Ceci est particulièrement conseillé pour les requêtes SQL
 
+<pre>$sql = &quot;SELECT `id`, `name` from `people` &quot;
+     . &quot;WHERE `name`='Eric' OR `name`='Caroline'&quot;;</pre>
 
 La syntaxe ci-dessus est préférée à l'échappement des apostrophes car elle est plus facile à lire.
 
