@@ -9,19 +9,20 @@ Les balises courtes d'ouvertures (&quot;&lt;?&quot;) ne sont pas autorisées. Po
 
 ####  Chaînes littérales
 
-Lorsqu'une chaîne est littérale (c'est-à-dire qu'elle ne contient pas de substitution de variables), l'apostrophe ou guillemet simple doit être utilisé pour démarquer la chaîne :
+Lorsqu'une chaîne est littérale (c'est-à-dire qu'elle ne contient pas de substitution de variables), l'apostrophe ou guillemet simple doit être utilisé pour démarquer la chaîne.
+
 <pre>$a = 'Exemple de chaîne de caractères';</pre>
 
 ####  Chaînes de caractères littérales avec apostrophes
 
 Lorsque qu'une chaîne littérale contient des apostrophes, il est permis de les démarquer en utilisant les guillemets doubles. Ceci est particulièrement conseillé pour les requêtes SQL
 
-<pre>$sql = &quot;SELECT `id`, `name` from `people` &quot;
-     . &quot;WHERE `name`='Eric' OR `name`='Caroline'&quot;;</pre>
+<pre>$sql = "SELECT `id`, `name` from `people` "
+     . "WHERE `name`='Eric' OR `name`='Caroline'";</pre>
 
 La syntaxe ci-dessus est préférée à l'échappement des apostrophes car elle est plus facile à lire.
 
-#### Substitution de variables
+### Substitution de variables
 
 La substitution des variables est permise en utilisant une de ces deux formes :
 <pre>$greeting = &quot;Bonjour $name, bienvenue !&quot;;
