@@ -1,1 +1,1 @@
-[[_TOC_]]
+[[my internal link|internal-ref]]
