@@ -46,11 +46,10 @@ Note : L'utilisation de la &quot;notationCamel&quot; est réservée aux fichier 
 
 Tout fichier contenant du code PHP doit se terminer par l'extension &quot;.php&quot;. Ces exemples montrent des noms de fichiers acceptables :
 
-      <pre>
-personnes.php
-personnes_ajout.php
-personnes-ajout.php 
-personnesAjout.php</pre>
+`personnes.php`
+`personnes_ajout.php`
+`personnes-ajout.php `
+`personnesAjout.php`
 
 ### Fonctions et méthodes
 
